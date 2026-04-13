@@ -1,0 +1,24 @@
+<%- include('partials/header') %>
+  <main>
+    <div class="ui segment">
+      <h1>Index Route</h1>
+      <p>This is the INDEX route</p>
+
+      <ul>
+       <% animals.forEach(function(animal) { %>
+         <li class="ui segment">
+           <strong><%= animal.name %></strong>
+           é <%= animal.description %>.
+         </li>
+       <% }); %>
+     </ul>
+     
+    </div>
+  </main>
+
+  <footer>
+    <%- include('partials/footer') %>
+  </footer>
+
+  </body>
+</html>
